@@ -1,4 +1,4 @@
-![Hasanagha Bayramov | Aspiring Penetration Tester | Web Application Security | Baku, Azerbaijan](cybersecurity-banner.svg)
+![Hasanagha Bayramov | Aspiring Penetration Tester | Web and API Security, Server Pentesting, Linux and Networking | Baku, Azerbaijan](cybersecurity-banner.svg)
 
 <p align="center">
   <a href="https://hasanaghas.com"><strong>Portfolio</strong></a> ·
@@ -12,18 +12,19 @@
 <td width="62%" valign="top">
 <h2>About me</h2>
 <p>I’m Hasanagha Bayramov, an aspiring penetration tester based in Baku, Azerbaijan. I study Computer Engineering at Azerbaijan State Oil and Industry University (ASOIU) and train in Red Team and Penetration Testing at MilliSec.</p>
-<p>I started programming around 2020. Understanding how applications make decisions and enforce permissions drew me toward offensive security. I now focus on web application security, with hands-on practice in controlled labs using Burp Suite, Kali Linux, and Ubuntu Server.</p>
+<p>I started programming around 2020. Understanding how applications make decisions and enforce permissions drew me toward offensive security. My lab work covers web application and API security, server penetration testing, and Linux privilege escalation. I use Burp Suite for web testing and work with Kali Linux and Ubuntu Server to build my Linux and networking skills.</p>
 <p>I built <strong>CampusSecure</strong> to explore how authorization decisions affect what different users can see and do in a web application. Outside of security, I enjoy video editing and color grading.</p>
-<p><strong>Open to cybersecurity internships and junior roles with a focus on web application security.</strong></p>
+<p><strong>Open to cybersecurity internships and junior roles in offensive security and penetration testing.</strong></p>
 </td>
 <td width="38%" valign="top">
 <h2>Current focus</h2>
 <ul>
+<li>Server penetration testing</li>
 <li>Web application &amp; API security</li>
+<li>Linux privilege escalation labs</li>
+<li>Linux &amp; networking fundamentals</li>
 <li>Access control &amp; authorization</li>
-<li>Penetration testing in labs</li>
 <li>Red Team fundamentals</li>
-<li>Linux &amp; networking</li>
 </ul>
 <h3>Lab toolkit</h3>
 <p><code>Burp Suite</code> <code>Kali Linux</code> <code>Ubuntu Server</code> <code>Docker</code> <code>Git</code></p>
@@ -57,7 +58,7 @@ A bilingual English and Azerbaijani portfolio with a project gallery, a CampusSe
 
 ## Technical skills
 
-- **Security practice** · Web and API authorization, penetration testing labs, Burp Suite Proxy and Repeater
+- **Security practice** · Server penetration testing, Linux privilege escalation labs, web and API authorization, Burp Suite Proxy and Repeater
 - **Development** · Python, Flask, SQLite, C, C++, Java, HTML, CSS, JavaScript
 - **Tools and systems** · Kali Linux, Ubuntu Server, Docker, Git, and networking fundamentals
 
