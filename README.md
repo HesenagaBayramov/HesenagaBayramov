@@ -1,4 +1,4 @@
-![Hasanagha Bayramov, aspiring penetration tester studying Red Team fundamentals](./cybersecurity-banner.svg)
+![Hasanagha Bayramov, aspiring penetration tester studying Red Team fundamentals](https://raw.githubusercontent.com/HesenagaBayramov/HesenagaBayramov/b880a80ca53cdce306dd94551021df47df1188ca/cybersecurity-banner.svg)
 
 <p align="center">
   <a href="https://hasanaghas.com"><img alt="Visit portfolio" height="30" src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-dff688?style=for-the-badge&amp;labelColor=484d48"></a>
