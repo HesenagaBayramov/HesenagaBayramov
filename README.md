@@ -1,4 +1,4 @@
-![Hasanagha Bayramov | Aspiring Penetration Tester | Web and API Security, Server Pentesting, Linux and Networking | Baku, Azerbaijan](cybersecurity-banner.svg)
+![Hasanagha Bayramov | Aspiring Penetration Tester | Web and API Security, Server Pentesting, Linux and Networking | Baku, Azerbaijan](https://raw.githubusercontent.com/HesenagaBayramov/HesenagaBayramov/5004ee6b4c9727baa412dcf210bcccf90a7dfd9b/cybersecurity-banner.svg)
 
 <p align="center">
   <a href="https://hasanaghas.com"><strong>Portfolio</strong></a> ·
