@@ -1,10 +1,10 @@
 ![Hasanagha Bayramov | Aspiring Penetration Tester | Web and API Security, Server Pentesting, Linux and Networking | Baku, Azerbaijan](https://raw.githubusercontent.com/HesenagaBayramov/HesenagaBayramov/5004ee6b4c9727baa412dcf210bcccf90a7dfd9b/cybersecurity-banner.svg)
 
 <p align="center">
-  <a href="https://hasanaghas.com"><strong>Portfolio</strong></a> ·
-  <a href="https://hasanaghas.com/cv/hasanagha-bayramov.pdf"><strong>View CV</strong></a> ·
-  <a href="https://www.linkedin.com/in/hasanagha-bayramov-a4324134a/"><strong>LinkedIn</strong></a> ·
-  <a href="https://github.com/HesenagaBayramov?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://hasanaghas.com"><img alt="Visit portfolio" height="30" src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-dff688?style=for-the-badge&amp;labelColor=484d48"></a>
+  <a href="https://hasanaghas.com/cv/hasanagha-bayramov.pdf"><img alt="View CV PDF" height="30" src="https://img.shields.io/badge/CV-VIEW_PDF-252926?style=for-the-badge&amp;labelColor=484d48"></a>
+  <a href="https://www.linkedin.com/in/hasanagha-bayramov-a4324134a/"><img alt="Connect on LinkedIn" height="30" src="https://img.shields.io/badge/LINKEDIN-CONNECT-252926?style=for-the-badge&amp;labelColor=484d48"></a>
+  <a href="https://github.com/HesenagaBayramov?tab=repositories"><img alt="Browse GitHub repositories" height="30" src="https://img.shields.io/badge/GITHUB-REPOSITORIES-252926?style=for-the-badge&amp;labelColor=484d48&amp;logo=github&amp;logoColor=dff688"></a>
 </p>
 
 <table>
