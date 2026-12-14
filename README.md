@@ -1,4 +1,4 @@
-![Hasanagha Bayramov, aspiring penetration tester training in Red Team fundamentals in Baku, Azerbaijan](./cybersecurity-banner.svg)
+![Hasanagha Bayramov, aspiring penetration tester studying Red Team fundamentals](./cybersecurity-banner.svg)
 
 <p align="center">
   <a href="https://hasanaghas.com"><img alt="Visit portfolio" height="30" src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-dff688?style=for-the-badge&amp;labelColor=484d48"></a>
@@ -6,15 +6,13 @@
   <a href="https://www.linkedin.com/in/hasanagha-bayramov-a4324134a/"><img alt="Connect on LinkedIn" height="30" src="https://img.shields.io/badge/LINKEDIN-CONNECT-252926?style=for-the-badge&amp;labelColor=484d48"></a>
 </p>
 
-I’m a Computer Engineering student at ASOIU, training in penetration testing and Red Team fundamentals at MilliSec. My lab work covers server penetration testing, web and API security, and Linux and networking.
+I study Computer Engineering at ASOIU and train at MilliSec, with lab work in server penetration testing, web and API security, Linux, and networking.
 
-**Open to cybersecurity internships and junior roles in offensive security and penetration testing.**
+**Open to offensive security internships and junior roles.**
 
-## Featured project
+## [CampusSecure](https://github.com/HesenagaBayramov/CampusSecure)
 
-### [CampusSecure](https://github.com/HesenagaBayramov/CampusSecure)
-
-I built a fictional university portal to study server-side authorization. The lab compares how the same application handles record ownership, staff-only actions, and protected profile fields under two authorization policies. Automated tests cover these checks, and the security report documents the results.
+I built a fictional university portal for a web and API security lab. It compares two server-side authorization policies for record ownership, staff-only actions, and protected profile fields.
 
 **Stack** · Python, Flask, SQLite, pytest
 
